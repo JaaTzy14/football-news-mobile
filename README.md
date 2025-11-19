@@ -1,6 +1,9 @@
 # football_news
 
-A new Flutter project.
+[![Build Status](https://app.bitrise.io/app/44601732-dd35-4775-90be-0e827b756cc4/status.svg?token=SuupCykva7plmmZvVqDqFQ&branch=master)](https://app.bitrise.io/app/44601732-dd35-4775-90be-0e827b756cc4)
+
+## Download
+Download aplikasi versi terbaru: [Download APK](https://app.bitrise.io/app/44601732-dd35-4775-90be-0e827b756cc4/installable-artifacts/64066c4f217af9ea/public-install-page/8ce89feb1ea99613d159ff344496fe03)
 
 ## Getting Started
 
